@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bahama Islands", "Bahama Islands.csproj", "{FA976CD6-9401-80FE-C55E-6787B4DACE6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA976CD6-9401-80FE-C55E-6787B4DACE6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA976CD6-9401-80FE-C55E-6787B4DACE6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA976CD6-9401-80FE-C55E-6787B4DACE6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA976CD6-9401-80FE-C55E-6787B4DACE6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF5BDD04-E16B-4959-BA4A-F4DE31329012}
+	EndGlobalSection
+EndGlobal
